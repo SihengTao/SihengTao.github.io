@@ -32,6 +32,14 @@
     {% include head.liquid %}
     <style>
 
+{% if page.url == '/research/' %}
+article > p {
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+{% endif %}
+
 body > footer {
   display: none !important;
 }
