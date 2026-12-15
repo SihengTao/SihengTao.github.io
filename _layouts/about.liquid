@@ -27,6 +27,20 @@ layout: default
 <div class="contact-icons">{% social_links %}</div>
 </aside>
 </div>
+{% assign home_news = site.news | where: "homepage", true | sort: "date" | reverse %}
+{% if home_news.size > 0 %}
+<section class="st-section" id="news">
+<h2>News</h2>
+<div class="st-timeline">
+{% for item in home_news %}
+<div class="st-event">
+<time class="date" datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%b %d, %Y" }}</time>
+{{ item.content }}
+</div>
+{% endfor %}
+</div>
+</section>
+{% endif %}
 <section class="st-section" id="experience">
 <h2>Experience</h2>
 <div class="st-timeline">
