@@ -18,8 +18,9 @@ image: /assets/img/broad-retreat-2026.webp
       style="display: block; width: 100%; height: auto; border-radius: 8px;"
     >
   </a>
-  <div style="flex: 2 1 20rem; min-width: 0;">
-    I presented our poster on T cell aging at the <strong>22nd Broad Retreat</strong>.
+  <div style="flex: 2 1 20rem; min-width: 0; text-align: justify; text-align-last: left;">
+    I presented our poster on T cell aging at the <em>22nd Broad Retreat</em>.
     We used <strong>Chromnitron</strong> to predict age-related changes in protein–DNA binding and identify candidate regulators that could help restore T cell function.
+    It was a pleasure discussing our work with everyone who stopped by!
   </div>
 </div>
