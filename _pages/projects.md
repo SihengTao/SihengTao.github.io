@@ -50,7 +50,7 @@ html[data-theme="dark"] .research-list .logos { padding: .5rem; }
     <img class="mgh" src="{{ '/assets/img/research/MGH_horizontal.png' | relative_url }}" alt="Massachusetts General Hospital">
   </div>
   </div>
-  <p>In Dr. Bo Xia’s lab at the Broad Institute of MIT and Harvard, I use statistical modeling and deep learning to study how cells’ past experiences shape their future fate and how we might reprogram these lasting effects.</p>
+  <p>In Dr. Bo Xia’s lab at the Broad Institute of MIT and Harvard, I study how gene regulatory programs shape cell fate decisions and how we might redirect cell fate by perturbing these programs.</p>
 
   <section>
     <h3>Can one model capture motif-associated variation across epigenomic signals?</h3>
